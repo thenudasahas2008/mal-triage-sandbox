@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mal-triage-sandbox"
+version = "1.0.0"
+description = "Static PE binary analysis and malware triage suite"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Thenuda Sahas", email = "thenudasahas2008@gmail.com" }]
+dependencies = [
+    "pydantic>=2.0.0",
+]
+
+[project.scripts]
+mal-triage = "maltriage.cli:main"
