@@ -5,7 +5,7 @@ from maltriage.pe_parser import StaticPEInspector
 
 def main():
     parser = argparse.ArgumentParser(
-        description="MalTriage — Static File & Portable Executable (PE) Malware Inspector"
+        description="MalTriage - Static File & Portable Executable (PE) Malware Inspector"
     )
     parser.add_argument("file", help="Path to binary executable or file to triage")
     parser.add_argument("--json", action="store_true", help="Output triage report in JSON format")

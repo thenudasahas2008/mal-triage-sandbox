@@ -1,4 +1,4 @@
-# MalTriage — Static File & Portable Executable (PE) Binary Malware Inspector
+# MalTriage - Static File & Portable Executable (PE) Binary Malware Inspector
 
 [![Malware: Static Analysis](https://img.shields.io/badge/Security-Static%20Binary%20Analysis-red.svg)](#)
 [![Python: 3.11+](https://img.shields.io/badge/Python-3.11%2B-blue.svg)](#)
@@ -17,7 +17,7 @@ MalTriage is a static binary analysis and malware triage suite designed for secu
   - **Keylogging & Input Sniffing**: `SetWindowsHookExA`, `SetWindowsHookExW`, `GetAsyncKeyState`.
   - **Anti-Debugging Defense Evasion**: `IsDebuggerPresent`, `CheckRemoteDebuggerPresent`.
   - **Persistence**: Registry auto-start modifications (`RegSetValueEx`).
-- **Composite Threat Scoring**: Computes a 0–100 risk score and classifies binaries into `BENIGN`, `SUSPICIOUS`, or `MALICIOUS` verdicts.
+- **Composite Threat Scoring**: Computes a 0-100 risk score and classifies binaries into `BENIGN`, `SUSPICIOUS`, or `MALICIOUS` verdicts.
 
 ---
 
